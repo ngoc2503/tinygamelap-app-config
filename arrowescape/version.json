@@ -2,7 +2,7 @@
   "latestVersion": "1.1.0",
   "latestVersionCode": 2,
   "minVersionCode": 1,
-  "updateEnabled": false,
+  "updateEnabled": true,
   "messageVi": "Phiên bản mới đã sẵn sàng.",
   "messageEn": "A new version is available."
 }

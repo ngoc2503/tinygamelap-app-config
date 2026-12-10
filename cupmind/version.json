@@ -1,0 +1,9 @@
+{
+  "appName": "CupMind",
+  "latestVersion": "1.1.1",
+  "minimumVersion": "1.1.1",
+  "forceUpdate": true,
+  "updateUrl": "https://play.google.com/store/apps/details?id=com.tinygamelab.cupmind",
+  "messageEn": "A new version of CupMind is available. Please update to continue playing.",
+  "messageVi": "Phiên bản mới của CupMind đã có sẵn. Vui lòng cập nhật để tiếp tục chơi."
+}

@@ -1,0 +1,12 @@
+
+{
+  "android": {
+    "enabled": true,
+    "latestVersionCode": 140,
+    "latestVersionName": "0.7.5.1.7.0",
+    "releaseNotes": {
+      "en": "A new version of Accovault is available. Please update to enjoy the latest improvements, enhanced security, and a better user experience.",
+      "vi": "Phiên bản mới của Accovault đã có sẵn. Vui lòng cập nhật để trải nghiệm những cải tiến mới nhất, tăng cường bảo mật và nâng cao trải nghiệm sử dụng."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "platform": "android",
+  "packageName": "com.tinygamelab.debtbook",
+  "latestVersionCode": 42,
+  "latestVersionName": "0.8.1.0.5.1",
+  "minimumSupportedVersionCode": 1,
+  "updateEnabled": false,
+  "checkIntervalHours": 24,
+  "reminderIntervalHours": 48,
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.tinygamelab.debtbook",
+  "releaseNotes": {
+    "vi": [
+      "Phiên bản mới mang đến những cải tiến về hiệu suất, trải nghiệm người dùng và độ ổn định. Hãy cập nhật để có trải nghiệm tốt hơn với Duebivo."
+    ],
+    "en": [
+      "The latest version brings improvements to performance, user experience, and stability. Update Duebivo for a better experience."
+    ]
+  }
+}

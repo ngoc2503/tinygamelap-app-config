@@ -6,7 +6,7 @@
   "latestVersionCode": 42,
   "latestVersionName": "0.8.1.0.5.1",
   "minimumSupportedVersionCode": 1,
-  "updateEnabled": false,
+  "updateEnabled": true,
   "checkIntervalHours": 24,
   "reminderIntervalHours": 48,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.tinygamelab.debtbook",

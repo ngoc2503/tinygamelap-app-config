@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "enabled": false,
+  "enabled": true,
   "platform": "android",
   "packageName": "com.tinygamelab.debtbook",
   "latestVersionCode": 42,
